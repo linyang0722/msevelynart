@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://linyangart.com/sitemap.xml
